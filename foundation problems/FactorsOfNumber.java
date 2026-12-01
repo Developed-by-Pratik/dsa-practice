@@ -6,11 +6,24 @@ public class FactorsOfNumber {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
 
+        // T - O(n)
         for(int i = 1; i <= n; i++) {
             if (n%i == 0) {
-                System.out.println(i);
+                System.out.print(i + "\t");
             }
         }
+        System.out.println();
+
+        // Optimized - T - O(√n)
+        int count = 0;
+        for(int i = 1; i * i <= n; i++) {
+            if(i * i == n) {
+                count++;
+            } else if (n%i == 0) {
+                count += 2;
+            }
+        }
+        System.out.print(count + "\t");
 
     }
 }
