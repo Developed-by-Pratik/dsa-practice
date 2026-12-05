@@ -9,9 +9,12 @@ public class ReverseArray {
 
         System.out.println("Original array: " + Arrays.toString(arr));
 
-        int left = 0;
-        int right = arr.length - 1;
+        reverse(arr, 0, arr.length - 1);
 
+        System.out.println("Reversed array: " + Arrays.toString(arr));
+    }
+
+    static void reverse(int[] arr, int left, int right) {
         while (left < right) {
             int temp = arr[left];
             arr[left] = arr[right];
@@ -20,7 +23,5 @@ public class ReverseArray {
             left++;
             right--;
         }
-
-        System.out.println("Reversed array: " + Arrays.toString(arr));
     }
 }
