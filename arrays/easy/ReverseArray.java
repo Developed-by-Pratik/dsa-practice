@@ -15,6 +15,7 @@ public class ReverseArray {
     }
 
     static void reverse(int[] arr, int left, int right) {
+        // Swap outer elements until all pairs meet in the middle.
         while (left < right) {
             int temp = arr[left];
             arr[left] = arr[right];

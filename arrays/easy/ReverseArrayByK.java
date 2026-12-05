@@ -8,7 +8,7 @@ public class ReverseArrayByK {
         int[] arr = {10, 20, 30, 40, 50, 60, 70};
 
         int k = 24;
-        // Case : K is bigger than arr length !
+        // Normalize k so it works even when k is larger than the array.
         k = k % arr.length;
 
         int lastIndex = arr.length - 1;

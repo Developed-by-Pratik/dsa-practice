@@ -3,7 +3,6 @@ import java.util.Scanner;
 public class PrimeNumber {
 
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
 
@@ -12,18 +11,21 @@ public class PrimeNumber {
         // A prime number has exactly two factors: 1 and itself.
         if (n <= 1) {
             System.out.println(n + " is Not Prime!");
+            sc.close();
             return;
         }
 
         boolean isPrime = true;
 
-        // Check for divisors up to √n.
+        // Check only up to sqrt(n), using n / i to avoid overflow.
         for (int i = 2; i <= n / i; i++) {
             if (n % i == 0) {
                 isPrime = false;
                 break;
             }
         }
+
+        sc.close();
 
         // Print the result.
         if (isPrime) {
