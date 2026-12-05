@@ -6,7 +6,11 @@ public class ReverseArrayByK {
 
     public static void main(String[] args) {
         int[] arr = {10, 20, 30, 40, 50, 60, 70};
-        int k = 3;
+
+        int k = 24;
+        // Case : K is bigger than arr length !
+        k = k % arr.length;
+
         int lastIndex = arr.length - 1;
 
         System.out.println("Original array: " + Arrays.toString(arr));
