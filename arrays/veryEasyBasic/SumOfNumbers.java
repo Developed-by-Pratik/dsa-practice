@@ -1,4 +1,4 @@
-package arrays.basic;
+package arrays.veryEasyBasic;
 
 public class SumOfNumbers {
 

@@ -5,7 +5,14 @@ public class SwapVariables {
         int b = 20;
         System.out.println("A : " + a + " B : " + b);
 
-        // Swap without using a third variable.
+        // using third variable
+//        int c = a;
+//        a = b;
+//        b = c;
+//        System.out.println("A : " + a + " B : " + b);
+
+
+        // without using third variable
         a = a + b;
         b = a - b;
         a = a - b;

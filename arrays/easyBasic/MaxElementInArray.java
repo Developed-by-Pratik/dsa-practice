@@ -1,4 +1,4 @@
-package arrays.easy;
+package arrays.easyBasic;
 
 public class MaxElementInArray {
 
